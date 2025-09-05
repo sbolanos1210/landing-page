@@ -8,3 +8,11 @@ spread out within the viewfinder.
 
 # Replections after completing the project.
 
+
+
+
+
+
+
+
+Photo Credit to Simon Migaj (https://www.instagram.com/simonmigaj/#)
