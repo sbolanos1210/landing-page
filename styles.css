@@ -1,36 +1,123 @@
-*{
+/* *{
     border: solid 1px red;
+} */
+
+html, body{
+    margin: 0;
 }
 
 .body{
     font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     display: flex;
     flex-direction: column;
-    flex: 1;
-}
-
-.first-row{
-    display: flex;
-    flex: 1;
-    justify-content: space-between;
-}
-
-.header-list{
-    display: flex;
-    flex-direction: row;
 }
 
 .top{
     background-color: #1f2937;
     color: white;
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    flex: 1;
+    flex-direction: column;
     font-weight: 900;
+}
+
+.first-row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex: 1;
+    margin-bottom: 100px;
+    padding-left: 20%;
+    padding-right: 20%;
+    font-size: larger;
+}
+
+.hero-logo{
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.header-links{
+    display: flex;
+    flex-direction: row;
+    display: inline;  
+}
+
+.second-row{
+    display: flex;
+    flex-direction: row;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+
+.hero-main-text{
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.second-row-text{
+    display: flex;
+    width: 450px;
+    flex-wrap: wrap;
+    padding-right: 200px;
+    padding-bottom: 100px;
+    font-size: 18px;
+    color: #E5E7EB;
+    padding-bottom: 150px;
+}
+
+.signup{
+    background-color: #3882F6;
+    color: white;
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: 900;
+    font-size: large;
+    border: 0;
+}
+
+.middle{
+    display: flex;
+    padding-left: 20%;
+    padding-right: 20%;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+}
+
+.random{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 500px;
+}
+
+.box{
+    border: solid #3882f6;
+    height: 100px;
+    width: 100px;
+}
+
+
+img{
+    height: 200px;
+    width: 500px;
 }
 
 ul{
     list-style: none;
     margin: 0;
     padding: 0;
+}
+
+li{
+    display: inline;
+    padding: 0 10px;
 }
