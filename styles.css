@@ -122,7 +122,40 @@ html, body{
     align-items: center;
     justify-content: center;
     text-align: center;
-    
+}
+
+.testimonial{
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    padding-left: 30%;
+    padding-right: 25%;
+    font-weight: 300;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+    flex-wrap: wrap;
+    flex: 1;
+    margin: 0;
+}
+
+.quote{
+    font-style: italic;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+}
+
+.thor{
+    padding-top:  20px;
+    display: flex;
+    justify-content: flex-end;
+    align-content: flex-end;
+    font-weight: 900;
 }
 
 img{
