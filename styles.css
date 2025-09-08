@@ -12,6 +12,7 @@ html, body{
     flex-direction: column;
 }
 
+/* <!-- Header Block --> */
 .top{
     background-color: #1f2937;
     color: white;
@@ -81,6 +82,7 @@ html, body{
     border: 0;
 }
 
+/* <!-- Random Information Block --> */
 .middle{
     display: flex;
     padding-left: 20%;
@@ -124,6 +126,7 @@ html, body{
     text-align: center;
 }
 
+/* <!-- Testimonial Block --> */
 .testimonial{
     background-color: #E5E7EB;
     font-size: 36px;
@@ -157,6 +160,49 @@ html, body{
     align-content: flex-end;
     font-weight: 900;
 }
+
+/* <!-- Call to Action Block --> */
+.bottom{
+    height: 500px;
+    display: flex;
+    padding-left: 25%;
+    padding-right: 25%;
+    justify-content: center;
+    align-items: center;
+}
+
+.blue-block{
+    background-color: #3882F6;
+    color: white;
+    padding-left: 10%;
+    padding-right: 10%;
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    height: 150px;
+    font-size: larger;
+}
+
+.bold{
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.invertedsignup{
+    border: solid 2px white;
+    background-color: #3882F6;
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-weight: 900;
+    font-size: large;
+    color: white;
+}
+
 
 img{
     height: 200px;
