@@ -203,6 +203,17 @@ html, body{
     color: white;
 }
 
+.footer{
+    background-color: #1f2937;
+    color: white;
+    display: flex;
+    flex: 1; 
+    justify-content: center;
+    height: 80px;
+    align-items: center;
+    font-weight: bold;
+
+}
 
 img{
     height: 200px;
